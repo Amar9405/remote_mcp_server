@@ -1,0 +1,37 @@
+{
+    "Food": [
+        "groceries",
+        "dining out",
+        "coffee"
+    ],
+    "Transport": [
+        "fuel",
+        "public transport",
+        "cab",
+        "parking"
+    ],
+    "Housing": [
+        "rent",
+        "maintenance",
+        "utilities",
+        "internet"
+    ],
+    "Health": [
+        "medicines",
+        "doctor",
+        "fitness"
+    ],
+    "Education": [
+        "books",
+        "courses",
+        "subscriptions"
+    ],
+    "Entertainment": [
+        "movies",
+        "gaming",
+        "outings"
+    ],
+    "Other": [
+        "misc"
+    ]
+}
